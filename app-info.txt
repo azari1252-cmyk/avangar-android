@@ -1,0 +1,10 @@
+Avangar Android App
+Version: 0.1.0
+Platform: Android
+Language: Persian (Farsi)
+Status: Prototype Development
+
+Project Goal:
+A Persian text-to-speech application with natural voices,
+long text support, audio export, pronunciation controls,
+and editable automatic Persian diacritization.
